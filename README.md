@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0326-power-of-three](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -173,4 +174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0069-sqrtx) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
