@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0441-arranging-coins](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0704-binary-search) |
 ## Math
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0415-add-strings) |
+| [0441-arranging-coins](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0728-self-dividing-numbers](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
