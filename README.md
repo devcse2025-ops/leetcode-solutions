@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0338-counting-bits](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0338-counting-bits) |
 ## String Matching
 |  |
 | ------- |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0137-single-number-ii](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1486-xor-operation-in-an-array](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 ## Bracket Sequences
