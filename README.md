@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [0409-longest-palindrome](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [1189-maximum-number-of-balloons](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1207-unique-number-of-occurrences](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [0409-longest-palindrome](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
@@ -213,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0506-relative-ranks) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
