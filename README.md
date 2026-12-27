@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0728-self-dividing-numbers](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
+| [1137-n-th-tribonacci-number](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0338-counting-bits) |
+| [1137-n-th-tribonacci-number](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## String Matching
 |  |
 | ------- |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Counting
 |  |
 | ------- |
