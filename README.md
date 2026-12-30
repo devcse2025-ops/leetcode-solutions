@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0506-relative-ranks](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0506-relative-ranks) |
+| [0682-baseball-game](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0704-binary-search) |
 | [1207-unique-number-of-occurrences](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1470-shuffle-the-array](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/1470-shuffle-the-array) |
@@ -130,11 +131,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Simulation
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0415-add-strings) |
+| [0682-baseball-game](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/devcse2025-ops/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 ## Prefix Sum
